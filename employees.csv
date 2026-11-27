@@ -1,0 +1,13 @@
+employee_id,employee_name,store_id,job_title,hire_date,salary_inr,employment_status
+E001,Rahul Mehta,ST001,Store Manager,2021-02-26,65000,Active
+E002,Sneha Rao,ST002,Sales Associate,2021-04-14,32000,On Leave
+E003,Karan Shah,ST003,Inventory Analyst,2021-05-31,42000,Active
+E004,Pooja Nair,ST004,Cashier,2021-07-17,28000,Active
+E005,Amit Das,ST005,Sales Associate,2021-09-02,31000,On Leave
+E006,Nisha Iyer,ST006,Assistant Manager,2021-10-19,48000,Active
+E007,Vikram Patel,ST007,Store Manager,2021-12-05,67000,Active
+E008,Ritu Bose,ST008,Cashier,2022-01-21,29000,On Leave
+E009,Manish Kumar,ST001,Sales Associate,2022-03-09,33000,Active
+E010,Anjali Menon,ST002,Inventory Analyst,2022-04-25,44000,Active
+E011,Siddharth Jain,ST003,Sales Associate,2022-06-11,31500,On Leave
+E012,Kavya Reddy,ST004,Assistant Manager,2022-07-28,49000,Active

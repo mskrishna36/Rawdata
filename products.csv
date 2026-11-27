@@ -1,0 +1,16 @@
+product_id,product_name,category,unit_price,supplier_id,active
+P001,Wireless Mouse,Electronics,799,S002,True
+P002,Bluetooth Headphones,Electronics,1999,S003,True
+P003,USB-C Cable,Electronics,299,S004,True
+P004,Laptop Stand,Accessories,1299,S005,True
+P005,Notebook Set,Stationery,249,S001,True
+P006,Office Chair,Furniture,7499,S002,True
+P007,Water Bottle,Lifestyle,499,S003,True
+P008,Desk Lamp,Home,1599,S004,True
+P009,Keyboard,Electronics,1499,S005,True
+P010,Backpack,Lifestyle,2199,S001,True
+P011,Monitor 24 inch,Electronics,10999,S002,True
+P012,Pen Pack,Stationery,99,S003,True
+P013,Coffee Mug,Home,349,S004,True
+P014,Webcam,Electronics,2799,S005,True
+P015,Standing Desk,Furniture,15999,S001,False

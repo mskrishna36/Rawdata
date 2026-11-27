@@ -1,0 +1,13 @@
+return_id,order_id,product_id,return_date,return_reason,refund_amount,return_status
+R001,O0001,P001,2025-03-03,Wrong Item,1652.65,Received
+R002,O0002,P002,2025-03-05,Changed Mind,208.78,Rejected
+R003,O0003,P003,2025-03-07,Not as Described,796.32,Approved
+R004,O0004,P004,2025-03-09,Damaged,674.55,Received
+R005,O0005,P005,2025-03-11,Wrong Item,1880.71,Rejected
+R006,O0006,P006,2025-03-13,Changed Mind,1740.24,Approved
+R007,O0007,P007,2025-03-15,Not as Described,2246.62,Received
+R008,O0008,P008,2025-03-17,Damaged,354.31,Rejected
+R009,O0009,P009,2025-03-19,Wrong Item,1141.52,Approved
+R010,O0010,P010,2025-03-21,Changed Mind,220.02,Received
+R011,O0011,P011,2025-03-23,Not as Described,663.8,Rejected
+R012,O0012,P012,2025-03-25,Damaged,1337.58,Approved

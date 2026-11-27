@@ -1,0 +1,21 @@
+customer_id,first_name,last_name,email,city,state,signup_date,customer_segment
+C000,Aarav,Sharma,aarav.sharma@example.com,Hyderabad,Telangana,2024-01-05,Retail
+C001,Diya,Reddy,diya.reddy@example.com,Bengaluru,Karnataka,2024-01-16,Premium
+C002,Kabir,Patel,kabir.patel@example.com,Mumbai,Maharashtra,2024-01-27,Retail
+C003,Anaya,Iyer,anaya.iyer@example.com,Chennai,Tamil Nadu,2024-02-07,Wholesale
+C004,Vivaan,Kumar,vivaan.kumar@example.com,Delhi,Delhi,2024-02-18,Retail
+C005,Ishita,Nair,ishita.nair@example.com,Kochi,Kerala,2024-02-29,Premium
+C006,Arjun,Rao,arjun.rao@example.com,Pune,Maharashtra,2024-03-11,Retail
+C007,Meera,Das,meera.das@example.com,Kolkata,West Bengal,2024-03-22,Wholesale
+C008,Reyansh,Singh,reyansh.singh@example.com,Jaipur,Rajasthan,2024-04-02,Retail
+C009,Saanvi,Gupta,saanvi.gupta@example.com,Lucknow,Uttar Pradesh,2024-04-13,Premium
+C010,Advik,Joshi,advik.joshi@example.com,Ahmedabad,Gujarat,2024-04-24,Retail
+C011,Myra,Menon,myra.menon@example.com,Coimbatore,Tamil Nadu,2024-05-05,Retail
+C012,Rohan,Verma,rohan.verma@example.com,Indore,Madhya Pradesh,2024-05-16,Wholesale
+C013,Aadhya,Kulkarni,aadhya.kulkarni@example.com,Nagpur,Maharashtra,2024-05-27,Premium
+C014,Krishna,Pillai,krishna.pillai@example.com,Thiruvananthapuram,Kerala,2024-06-07,Retail
+C015,Tara,Bose,tara.bose@example.com,Bhubaneswar,Odisha,2024-06-18,Retail
+C016,Neil,Chawla,neil.chawla@example.com,Chandigarh,Chandigarh,2024-06-29,Premium
+C017,Kiara,Shah,kiara.shah@example.com,Surat,Gujarat,2024-07-10,Wholesale
+C018,Dhruv,Mishra,dhruv.mishra@example.com,Bhopal,Madhya Pradesh,2024-07-21,Retail
+C019,Navya,Rajan,navya.rajan@example.com,Visakhapatnam,Andhra Pradesh,2024-08-01,Premium

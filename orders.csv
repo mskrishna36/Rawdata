@@ -1,0 +1,31 @@
+order_id,customer_id,order_date,order_status,sales_channel,shipping_city,currency
+O0001,C001,2025-01-04,Shipped,Mobile App,Hyderabad,INR
+O0002,C002,2025-01-07,Processing,Store,Bengaluru,INR
+O0003,C003,2025-01-10,Cancelled,Website,Mumbai,INR
+O0004,C004,2025-01-13,Delivered,Mobile App,Chennai,INR
+O0005,C005,2025-01-16,Shipped,Store,Delhi,INR
+O0006,C006,2025-01-19,Processing,Website,Kochi,INR
+O0007,C007,2025-01-22,Cancelled,Mobile App,Pune,INR
+O0008,C008,2025-01-25,Delivered,Store,Kolkata,INR
+O0009,C009,2025-01-28,Shipped,Website,Jaipur,INR
+O0010,C010,2025-01-31,Processing,Mobile App,Lucknow,INR
+O0011,C011,2025-02-03,Cancelled,Store,Ahmedabad,INR
+O0012,C012,2025-02-06,Delivered,Website,Coimbatore,INR
+O0013,C013,2025-02-09,Shipped,Mobile App,Indore,INR
+O0014,C014,2025-02-12,Processing,Store,Nagpur,INR
+O0015,C015,2025-02-15,Cancelled,Website,Thiruvananthapuram,INR
+O0016,C016,2025-02-18,Delivered,Mobile App,Bhubaneswar,INR
+O0017,C017,2025-02-21,Shipped,Store,Chandigarh,INR
+O0018,C018,2025-02-24,Processing,Website,Surat,INR
+O0019,C019,2025-02-27,Cancelled,Mobile App,Bhopal,INR
+O0020,C020,2025-03-02,Delivered,Store,Visakhapatnam,INR
+O0021,C001,2025-03-05,Shipped,Website,Hyderabad,INR
+O0022,C002,2025-03-08,Processing,Mobile App,Bengaluru,INR
+O0023,C003,2025-03-11,Cancelled,Store,Mumbai,INR
+O0024,C004,2025-03-14,Delivered,Website,Chennai,INR
+O0025,C005,2025-03-17,Shipped,Mobile App,Delhi,INR
+O0026,C006,2025-03-20,Processing,Store,Kochi,INR
+O0027,C007,2025-03-23,Cancelled,Website,Pune,INR
+O0028,C008,2025-03-26,Delivered,Mobile App,Kolkata,INR
+O0029,C009,2025-03-29,Shipped,Store,Jaipur,INR
+O0030,C010,2025-04-01,Processing,Website,Lucknow,INR

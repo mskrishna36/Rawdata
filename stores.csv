@@ -1,0 +1,9 @@
+store_id,store_name,city,state,store_type,opened_date
+ST001,Hyderabad Central,Hyderabad,Telangana,Flagship,2020-04-15
+ST002,Bengaluru Mall,Bengaluru,Karnataka,Mall,2021-08-20
+ST003,Mumbai West,Mumbai,Maharashtra,High Street,2019-11-05
+ST004,Chennai Express,Chennai,Tamil Nadu,Mall,2022-02-10
+ST005,Delhi North,Delhi,Delhi,Flagship,2018-06-30
+ST006,Kochi Square,Kochi,Kerala,High Street,2023-01-12
+ST007,Pune Market,Pune,Maharashtra,Mall,2020-09-18
+ST008,Kolkata East,Kolkata,West Bengal,High Street,2021-03-25
