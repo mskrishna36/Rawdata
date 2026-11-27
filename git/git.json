@@ -1,0 +1,63 @@
+[
+    {
+        "p_relative_url" : "mskrishna36/Rawdata/refs/heads/main/customers.csv",
+      "p_sink_folder" : "customers",
+      "p_filename"    : "customers.csv"
+
+    },   
+    {
+        "p_relative_url" : "mskrishna36/Rawdata/refs/heads/main/employees.csv",
+      "p_sink_folder" : "Employees",
+      "p_filename"    : "employees.csv"
+
+    },
+    {
+        "p_relative_url" : "mskrishna36/Rawdata/refs/heads/main/inventory.csv",
+      "p_sink_folder" : "Inventory",
+      "p_filename"    : "inventory.csv"
+
+    },
+    {
+        "p_relative_url" : "mskrishna36/Rawdata/refs/heads/main/order_items.csv",
+      "p_sink_folder" : "Orderitems",
+      "p_filename"    : "order_items.csv"
+
+    },
+    {
+        "p_relative_url" : "mskrishna36/Rawdata/refs/heads/main/orders.csv",
+      "p_sink_folder" : "Orders",
+      "p_filename"    : "orders.csv"
+
+    },
+    {
+        "p_relative_url" : "mskrishna36/Rawdata/refs/heads/main/payments.csv",
+      "p_sink_folder" : "Payments",
+      "p_filename"    : "payments.csv"
+
+    },
+    {
+        "p_relative_url" : "mskrishna36/Rawdata/refs/heads/main/products.csv",
+      "p_sink_folder" : "Products",
+      "p_filename"    : "products.csv"
+
+    },
+    {
+        "p_relative_url" : "mskrishna36/Rawdata/refs/heads/main/returns.csv",
+      "p_sink_folder" : "Returns",
+      "p_filename"    : "returns.csv"
+
+    },
+    {
+        "p_relative_url" : "mskrishna36/Rawdata/refs/heads/main/shipments.csv",
+      "p_sink_folder" : "Shipments",
+      "p_filename"    : "shipments.csv"
+
+    },
+    {
+        "p_relative_url" : "mskrishna36/Rawdata/refs/heads/main/stores.csv",
+      "p_sink_folder" : "Stores",
+      "p_filename"    : "stores.csv"
+
+    }
+
+]
